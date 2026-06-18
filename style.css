@@ -1,0 +1,226 @@
+/* ==========================================================================
+   MOBILE FIXES (This will only apply to screens smaller than 768px)
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+
+  /* 1. Prevent the whole page from spilling sideways */
+  html, body {
+    width: 100%;
+    overflow-x: hidden; 
+  }
+
+  /* 2. Force images and videos to scale down safely */
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* 3. YOUR CUSTOM FIXES GO HERE */
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+    font-family: Arial, sans-serif; 
+}
+
+/* Background Video */
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Content */
+
+.hero {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 1;
+}
+
+.heading {
+    margin: 25px;
+    accent: #ff4d6d;
+    font-style: italic;
+}
+
+.letter-box {
+    margin: auto;
+    padding: 0%;
+    font-style: oblique;
+}
+
+.text{
+    margin: 25px;
+    display: block;
+    margin-bottom: 16px;
+    line-height: 1.7;
+    color: #f3e8f4;
+    letter-spacing: 0.3px;
+}
+
+.letter-box {
+    width: 75%;
+    max-width: 600px;
+
+    /* Glassmorphism/Oval backing so text is beautifully readable */
+    background: rgba(15, 5, 15, 0.65);
+    backdrop-filter: blur(8px);
+    /* Softens the glowing hearts behind it */
+    -webkit-backdrop-filter: blur(8px);
+
+    /* Rounded oval shaping */
+    border-radius: 40px;
+    border: 1px solid rgba(255, 117, 140, 0.2);
+    /* Soft pink border edge */
+
+    /* Enhanced Padding */
+    padding: 40px 45px;
+    box-sizing: border-box;
+
+    /* Text formatting */
+    font-size: 15px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+}
+
+.probutton {
+    margin: 20px;
+    background: linear-gradient(45deg, #ff4d6d, #ff758f);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+    transition: all 0.3s ease;
+    /* Smooth animation fallback */
+    outline: none;
+}
+
+/* Hover Effect: Glows and scales up slightly */
+.probutton:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(255, 77, 109, 0.6);
+    background: linear-gradient(45deg, #ff758f, #ff4d6d);
+}
+
+/* Click Effect: Sinks slightly when pressed */
+.probutton:active {
+    transform: translateY(-1px) scale(1.02);
+    box-shadow: 0 4px 10px rgba(255, 77, 109, 0.4);
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    .hero {
+        width: 95%;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: clamp(1.8rem, 5vw, 2.5rem);
+        margin: 15px 0;
+    }
+
+    .letter-box {
+        width: 90%;
+        max-width: 100%;
+        padding: 25px 20px;
+        border-radius: 25px;
+    }
+
+    .text {
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 15px 0;
+    }
+
+    .probutton {
+        width: 100%;
+        max-width: 300px;
+        padding: 14px 20px;
+        font-size: 15px;
+    }
+}
+
+/* Mobile Phones */
+@media screen and (max-width: 480px) {
+
+    .hero {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .heading {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+        margin: 10px 0;
+    }
+
+    .letter-box {
+        width: 95%;
+        padding: 20px 15px;
+        border-radius: 20px;
+    }
+
+    .text {
+        font-size: 13px;
+        line-height: 1.5;
+        letter-spacing: 0;
+    }
+
+    .probutton {
+        width: 100%;
+        font-size: 14px;
+        padding: 12px 18px;
+    }
+}
+
+/* Large Screens */
+@media screen and (min-width: 1200px) {
+
+    .letter-box {
+        max-width: 750px;
+    }
+
+    .heading {
+        font-size: 3rem;
+    }
+
+    .text {
+        font-size: 17px;
+    }
+}
+

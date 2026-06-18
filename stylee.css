@@ -1,0 +1,676 @@
+/* ==========================================================================
+   MOBILE FIXES (This will only apply to screens smaller than 768px)
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+
+  /* 1. Prevent the whole page from spilling sideways */
+  html, body {
+    width: 100%;
+    overflow-x: hidden; 
+  }
+
+  /* 2. Force images and videos to scale down safely */
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* 3. YOUR CUSTOM FIXES GO HERE */
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+#big-shot {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+#page2 {
+
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.letter {
+
+    width: 70%;
+    max-width: 900px;
+    text-align: center;
+    color: bisque;
+    font-family: Georgia, serif;
+    font-style: oblique;
+    z-index: 2;
+}
+
+.line {
+
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    animation: fadeUp 1s forwards;
+
+    font-size: 24px;
+
+}
+
+.line:nth-child(1) {
+    animation-delay: 1s;
+}
+
+.line:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.line:nth-child(3) {
+    animation-delay: 5s;
+}
+
+.line:nth-child(4) {
+    animation-delay: 7s;
+}
+
+.line:nth-child(5) {
+    animation-delay: 9s;
+}
+
+.line:nth-child(6) {
+    animation-delay: 13s;
+}
+
+.line:nth-child(7) {
+    animation-delay: 15s;
+}
+
+.line:nth-child(8) {
+    animation-delay: 17s;
+}
+
+.line:nth-child(9) {
+    animation-delay: 19s;
+}
+
+.highlight {
+
+    font-size: 34px;
+
+    font-weight: bold;
+}
+
+.forever {
+
+    font-size: 42px;
+
+    color: #ffd700;
+
+    text-shadow: 0 0 20px gold;
+}
+
+.home {
+
+    font-size: 46px;
+
+    color: #ffb6c1;
+
+    text-shadow: 0 0 25px pink;
+}
+
+.question {
+
+    opacity: 0;
+
+    animation: fadeUp 1s forwards;
+
+    animation-delay: 22s;
+
+    margin-top: 40px;
+
+    font-size: 42px;
+}
+
+.yesBtn {
+
+    opacity: 0;
+    margin: 30px;
+    padding: 30px;
+    animation: fadeUp 1s forwards;
+
+    animation-delay: 24s;
+
+    font-size: 22px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: white;
+
+    cursor: pointer;
+
+    transition: .4s;
+}
+
+.yesBtn:hover {
+
+    transform: scale(1.08);
+
+    box-shadow: 0 0 25px white;
+}
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #050816, #120f2d, #1d103d);
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+/* Animated Background */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(255, 182, 193, 0.15), transparent 25%),
+        radial-gradient(circle at 80% 70%, rgba(173, 216, 230, 0.12), transparent 25%);
+    animation: bgMove 15s ease-in-out infinite alternate;
+    z-index: -2;
+}
+
+@keyframes bgMove {
+    from {
+        transform: scale(1) translateY(0px);
+    }
+
+    to {
+        transform: scale(1.1) translateY(-20px);
+    }
+}
+
+
+/* ===========================
+   SOFT GLOW TEXT
+=========================== */
+
+.glow-text{
+    font-size:2rem;
+    font-weight:bold;
+    color:#ffd6e7;
+    animation:glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+
+from{
+text-shadow:
+0 0 5px #ff7eb3,
+0 0 10px #ff7eb3,
+0 0 20px #ff7eb3;
+}
+
+to{
+text-shadow:
+0 0 10px #fff,
+0 0 25px #ff4fa3,
+0 0 45px #ff4fa3;
+}
+
+}
+
+/* ===========================
+   FLOATING HEARTS
+=========================== */
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+z-index:-1;
+}
+
+.heart{
+position:absolute;
+bottom:-50px;
+font-size:25px;
+animation:floatHeart linear infinite;
+opacity:.8;
+}
+
+.heart:nth-child(1){
+left:10%;
+animation-duration:10s;
+}
+
+.heart:nth-child(2){
+left:25%;
+animation-duration:14s;
+font-size:35px;
+}
+
+.heart:nth-child(3){
+left:45%;
+animation-duration:12s;
+}
+
+.heart:nth-child(4){
+left:65%;
+animation-duration:16s;
+font-size:30px;
+}
+
+.heart:nth-child(5){
+left:85%;
+animation-duration:11s;
+}
+
+@keyframes floatHeart{
+
+0%{
+transform:translateY(0) scale(.8);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) rotate(360deg) scale(1.4);
+opacity:0;
+}
+
+}
+
+/* ===========================
+   FALLING FLOWERS
+=========================== */
+
+.flowers{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+z-index:-1;
+}
+
+.flower{
+position:absolute;
+top:-50px;
+font-size:28px;
+filter:blur(.4px);
+animation:fall linear infinite;
+}
+
+.flower:nth-child(1){
+left:5%;
+animation-duration:12s;
+}
+
+.flower:nth-child(2){
+left:20%;
+animation-duration:9s;
+}
+
+.flower:nth-child(3){
+left:40%;
+animation-duration:14s;
+}
+
+.flower:nth-child(4){
+left:60%;
+animation-duration:10s;
+}
+
+.flower:nth-child(5){
+left:80%;
+animation-duration:13s;
+}
+
+.flower:nth-child(6){
+left:95%;
+animation-duration:11s;
+}
+
+@keyframes fall{
+
+0%{
+transform:translateY(-50px) rotate(0deg);
+}
+
+100%{
+transform:translateY(110vh) translateX(80px) rotate(720deg);
+}
+
+}
+
+.final{
+font-size:3rem;
+font-weight:700;
+text-align:center;
+margin-top:80px;
+animation:pulse 2s infinite;
+color:#fff5d9;
+text-shadow:
+0 0 10px gold,
+0 0 25px gold,
+0 0 40px gold;
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.05);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.magic-btn{
+    position:relative;
+    display: block;
+    margin: 30px auto;
+    top:auto;
+    left:auto;
+    transform:none;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    font-size:20px;
+    cursor:pointer;
+
+    background:linear-gradient(45deg,#ff4d88,#ffcc00);
+    color:white;
+
+    box-shadow:
+        0 0 15px #ff4d88,
+        0 0 30px #ffcc00;
+
+    z-index:100;
+}
+
+#deerContainer{
+    display:none;
+}
+
+.left-video,
+.right-video{
+    position:absolute;
+    bottom:0;
+    width:350px;
+    z-index:5;
+
+    filter:
+        drop-shadow(0 0 20px pink)
+        drop-shadow(0 0 40px gold);
+
+    animation: float 4s ease-in-out infinite;
+}
+
+.left-video{
+    left:20px;
+}
+
+.right-video{
+    right:20px;
+    transform:scaleX(-1);
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+.right-video{
+    animation:floatRight 4s ease-in-out infinite;
+}
+
+@keyframes floatRight{
+    0%,100%{
+        transform:scaleX(-1) translateY(0);
+    }
+    50%{
+        transform:scaleX(-1) translateY(-15px);
+    }
+}
+
+/* ==================================================
+   TABLET RESPONSIVE
+================================================== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    #page2 {
+        min-height: 100vh;
+        height: auto;
+        padding: 20px;
+    }
+
+    .letter {
+        width: 90%;
+    }
+
+    .line {
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 12px;
+    }
+
+    .highlight {
+        font-size: 26px;
+    }
+
+    .forever {
+        font-size: 32px;
+    }
+
+    .home {
+        font-size: 34px;
+    }
+
+    .question {
+        font-size: 28px;
+        margin-top: 25px;
+    }
+
+    .yesBtn {
+        padding: 16px 30px;
+        font-size: 18px;
+        margin: 20px auto;
+        display: block;
+    }
+
+    .final {
+        font-size: 2rem;
+        padding: 0 15px;
+    }
+
+    .magic-btn {
+        font-size: 16px;
+        padding: 12px 24px;
+        width: auto;
+        max-width: 90%;
+        text-align: center;
+    }
+
+    .left-video,
+    .right-video {
+        width: 180px;
+    }
+}
+
+
+/* ==================================================
+   MOBILE RESPONSIVE
+================================================== */
+
+@media screen and (max-width: 480px) {
+
+    #page2 {
+        padding: 15px;
+    }
+
+    .letter {
+        width: 95%;
+    }
+
+    .line {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .highlight {
+        font-size: 22px;
+    }
+
+    .forever {
+        font-size: 26px;
+    }
+
+    .home {
+        font-size: 28px;
+    }
+
+    .question {
+        font-size: 22px;
+        margin-top: 20px;
+    }
+
+    .yesBtn {
+        width: 90%;
+        max-width: 280px;
+        padding: 14px 20px;
+        font-size: 16px;
+    }
+
+    .magic-btn {
+        top: 25%;
+        width: 90%;
+        max-width: 280px;
+        font-size: 15px;
+        padding: 12px 18px;
+    }
+
+    .final {
+        font-size: 1.6rem;
+        margin-top: 50px;
+        padding: 0 10px;
+    }
+
+    /* Deer videos */
+    .left-video,
+    .right-video {
+        width: 120px;
+        bottom: 10px;
+    }
+
+    .left-video {
+        left: 0;
+    }
+
+    .right-video {
+        right: 0;
+    }
+
+    .glow-text {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+}
+
+
+/* ==================================================
+   VERY SMALL PHONES
+================================================== */
+
+@media screen and (max-width: 360px) {
+
+    .line {
+        font-size: 13px;
+    }
+
+    .highlight {
+        font-size: 18px;
+    }
+
+    .forever {
+        font-size: 22px;
+    }
+
+    .home {
+        font-size: 24px;
+    }
+
+    .question {
+        font-size: 18px;
+    }
+
+    .left-video,
+    .right-video {
+        width: 90px;
+    }
+
+    .magic-btn {
+        font-size: 13px;
+    }
+}
